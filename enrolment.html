@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrolment</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: #2f9ad8;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.navbar nav a.active {
+    background: rgba(255,255,255,0.3);
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* Enrollment Section */
+.enroll-section {
+    background: #f4f8fc;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.form-container {
+    background: white;
+    width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+   
+    color:black;
+    padding:5px;
+    text-align: center;
+    background: #2f9ad8;
+    border-radius: 5px 5px 0 0 ;
+
+}
+
+.form-container p {
+    background: #2f9ad8;
+    text-align: center;
+    color: #555;
+    border-radius: 0 0 5px 5px;
+    padding: 3px;
+}
+
+/* Form */
+form h4 {
+    margin: 20px 0 10px;
+    color: #2f9ad8;
+}
+fieldset{
+    border:2px solid #ccc;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 5px;
+}
+legend{
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+input,select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+.radio-group {
+    margin-top: 8px;
+}
+
+.radio-group input {
+    width: auto;
+    margin-right: 5px;
+}
+
+.checkbox {
+    margin: 15px 0;
+    font-size: 13px;
+}
+.checkbox input{
+    width: auto;
+}
+.checkbox a {
+    color: #2f9ad8;
+    text-decoration: none;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2f9ad8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2383b8;
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo">📘 LearnHub</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="course.html">Courses</a>
+        <a href="#" class="active">Enroll</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- Enrollment Form -->
+<section class="enroll-section">
+    <div class="form-container">
+        <h2>Course Enrollment</h2>
+        <p>Please fill in the form below</p>
+
+        <form>
+
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>🧑‍💼 Personal Information</legend>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <label>Date of Birth</label>
+            <input type="date" required>
+
+             </fieldset>
+            <!-- Education -->
+           <fieldset>
+            <legend>🎓 Educational Background</legend>
+
+            <label>Highest Qualification</label>
+            <select>
+                <option>Select your qualification</option>
+                <option>High School</option>
+                <option>Diploma</option>
+                <option>Graduate</option>
+                <option>Post Graduate</option>
+            </select>
+
+            <label>Do you have any programming experience?</label>
+            <div class="radio-group">
+                <input type="radio" name="experience">Yes
+                <input type="radio" name="experience">No
+            </div>
+               </fieldset>
+            <!-- Course Selection -->
+            <fieldset>
+                <legend>📘 Course Selection</legend>
+
+            <label>Select Course</label>
+            <select>
+                <option>Choose a course</option>
+                <option>Web Development</option>
+                <option>Python Programming</option>
+                <option>Data Science</option>
+                <option>Mobile App Development</option>
+                <option>UI/UX Design</option>
+                <option>Artificial Intelligence</option>
+            </select>
+
+            <label>Why do you want to take this course?</label>
+            <textarea placeholder="Tell us about your goals"></textarea>
+            </fieldset>
+            <div class="checkbox">
+                <input type="checkbox" required>
+                I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+            </div>
+
+            <button type="submit">Complete Enrollment</button>
+
+        </form>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2024 LearnHub. All rights reserved.</p>
+    <p>Email: <a href="#">info@learnhub.com </a>| Phone: +91 1234567890</p>
+</footer>
+
+</body>
+</html>

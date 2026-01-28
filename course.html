@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>course</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: #2f9ad8;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.navbar nav a.active {
+    background: rgba(255,255,255,0.3);
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* Page Title */
+.page-title {
+    margin: 40px;
+    background: #2f9ad8;
+    color:black;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-title p {
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Courses Grid */
+.courses {
+    padding: 60px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Course Card */
+.course-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.course-img {
+    height: 120px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Image Colors */
+.purple { background: linear-gradient(135deg, #6a5acd, #836fff); }
+.pink { background: linear-gradient(135deg, #ff6aa2, #ff8ccf); }
+.blue { background: linear-gradient(135deg, #00c6ff, #0072ff); }
+.orange { background: linear-gradient(135deg, #ff9966, #ff5e62); }
+.teal { background: linear-gradient(135deg, #1abc9c, #16a085); }
+.gray { background: linear-gradient(135deg, #bdc3c7, #95a5a6); }
+
+.tag {
+    background: #a1d4f1;
+    padding: 5px;
+    font-size: 15px;
+    color: #2f9ad8;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.course-card h3 {
+    margin: 10px 0;
+}
+
+.course-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.course-footer {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.price {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.course-card button {
+    width: 100%;
+    padding: 10px;
+    background: #2f9ad8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.course-card button:hover {
+    background: #2383b8;
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo">📘 LearnHub</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#" class="active">Courses</a>
+        <a href="enrolment.html">Enroll</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- Page Title -->
+<section class="page-title">
+    <h1>Available Courses</h1>
+    <p>Choose from our wide range of expert-led courses</p>
+</section>
+
+<!-- Courses Section -->
+<section class="courses">
+    <div class="course-card">
+        <div class="course-img purple">💻</div>
+        <span class="tag">Web Development</span>
+        <h3>Complete Web Development Course</h3>
+        <p>Learn HTML, CSS, JavaScript, and modern web technologies from scratch.</p>
+        <div class="course-footer">
+            <span>⏰ 8 weeks</span>
+            <span class="price">₹2,999</span>
+        </div>
+        <button>Enroll Now</button>
+    </div>
+
+    <div class="course-card">
+        <div class="course-img pink">🐍</div>
+        <span class="tag">Programming</span>
+        <h3>Python Programming Masterclass</h3>
+        <p>Master Python programming from basics to advanced concepts.</p>
+        <div class="course-footer">
+            <span>⏰ 6 weeks</span>
+            <span class="price">₹2,499</span>
+        </div>
+        <button>Enroll Now</button>
+    </div>
+
+    <div class="course-card">
+        <div class="course-img blue">📊</div>
+        <span class="tag">Data Science</span>
+        <h3>Data Science Fundamentals</h3>
+        <p>Learn data analysis, visualization, and machine learning basics.</p>
+        <div class="course-footer">
+            <span>⏰ 8 weeks</span>
+            <span class="price">₹3,499</span>
+        </div>
+        <button>Enroll Now</button>
+    </div>
+
+    <div class="course-card">
+        <div class="course-img orange">📱</div>
+        <span class="tag">Mobile Development</span>
+        <h3>Mobile App Development</h3>
+        <p>Build mobile apps for iOS and Android using React Native.</p>
+        <div class="course-footer">
+            <span>⏰ 12 weeks</span>
+            <span class="price">₹3,999</span>
+        </div>
+        <button>Enroll Now</button>
+    </div>
+
+    <div class="course-card">
+        <div class="course-img teal">🎨</div>
+        <span class="tag">Design</span>
+        <h3>UI/UX Design Complete Course</h3>
+        <p>Learn user interface and user experience design principles.</p>
+        <div class="course-footer">
+            <span>⏰ 6 weeks</span>
+            <span class="price">₹2,799</span>
+        </div>
+        <button>Enroll Now</button>
+    </div>
+
+    <div class="course-card">
+        <div class="course-img gray">🤖</div>
+        <span class="tag">AI & ML</span>
+        <h3>Artificial Intelligence Basics</h3>
+        <p>Introduction to AI, machine learning, and neural networks.</p>
+        <div class="course-footer">
+            <span>⏰ 10 weeks</span>
+            <span class="price">₹4,499</span>
+        </div>
+        <button>Enroll Now</button>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2024 LearnHub. All rights reserved.</p>
+    <p>Email: <a href="#"> info@learnhub.com</a> | Phone: +91 1234567890</p>
+</footer>
+
+</body>
+</html>

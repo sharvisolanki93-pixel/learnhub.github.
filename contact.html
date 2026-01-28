@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+}
+
+/* Navbar */
+header {
+    background: #2f98d8;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 6px 12px;
+}
+
+header nav a.active,
+header nav a:hover {
+    background: rgba(255,255,255,0.2);
+    border-radius: 4px;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 50px 40px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.info {
+    background: #f7f9fc;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.info strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Form */
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 14px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 100px;
+    resize: none;
+}
+
+form button {
+    margin-top: 15px;
+    width: 100%;
+    background: #2f98d8;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #2384bf;
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">📘 LearnHub</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="course.html">Courses</a>
+        <a href="enrolment.html">Enroll</a>
+        <a href="#" class="active">Contact</a>
+    </nav>
+</header>
+
+<!-- Contact Section -->
+<section class="contact-section">
+    <div class="container">
+
+        <!-- Left Card -->
+        <div class="card">
+            <h2>Get In Touch</h2>
+            <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+
+            <div class="info">
+                <strong>✉️ Email</strong>
+                <p>info@learnhub.com<br>support@learnhub.com</p>
+            </div>
+
+            <div class="info">
+                <strong>📞 Phone</strong>
+                <p>+91 1234567890<br>Mon–Fri: 9:00 AM – 6:00 PM</p>
+            </div>
+
+            <div class="info">
+                <strong>📍 Address</strong>
+                <p>123 Education Street<br>Bangalore, Karnataka 560001</p>
+            </div>
+
+            <div class="info">
+                <strong>⏰ Business Hours</strong>
+                <p>Monday–Friday: 9:00 AM – 6:00 PM<br>
+                   Saturday: 10:00 AM – 4:00 PM</p>
+            </div>
+        </div>
+
+        <!-- Right Card -->
+        <div class="card">
+            <h2>Send Us a Message</h2>
+
+            <form>
+                <label>Your Name</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Your Email</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Subject</label>
+                <select>
+                    <option>Select a subject</option>
+                    <option>Course Inquiry</option>
+                    <option>Support</option>
+                    <option>Feedback</option>
+                </select>
+
+                <label>Message</label>
+                <textarea placeholder="Write your message here..."></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2024 LearnHub. All rights reserved</p>
+    <p>Email: <a href="#">info@learnhub.com </a>| Phone: +91 1234567890</p>
+</footer>
+
+</body>
+</html>
